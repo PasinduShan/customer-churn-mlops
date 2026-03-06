@@ -1,0 +1,26 @@
+# DVC ignore file
+# Patterns to ignore when pushing to DVC remote storage
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+
+# Logs
+*.log
+*.txt
+logs/
+
+# Temporary files
+*.tmp
